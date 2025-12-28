@@ -1,0 +1,21 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Inter', sans-serif;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+.table th {
+  font-weight: 600;
+}
+
+.btn {
+  border-radius: 6px;
+}
